@@ -7,7 +7,7 @@ import ContactForm from "@/components/home/ContactForm";
 export default function FencingServicesContent() {
     return (
         <main className="pt-20">
-            <OurServices />
+            <OurServices headingTag="h1" />
             <Contact showBgImage={false} />
             <ContactForm />
         </main>

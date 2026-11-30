@@ -4,7 +4,11 @@ import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import ScrollReveal from '@/components/ui/ScrollReveal';
 
-const OurServices = () => {
+interface OurServicesProps {
+    headingTag?: 'h1' | 'h2';
+}
+
+const OurServices = ({ headingTag: Heading = 'h2' }: OurServicesProps) => {
     const services = [
         {
             title: "Vinyl Fence",
@@ -51,9 +55,9 @@ const OurServices = () => {
                 {/* Header */}
                 <ScrollReveal type="fade-up">
                     <div className="text-center mb-16 max-w-4xl mx-auto">
-                        <h2 className="text-4xl md:text-5xl font-bold mb-4 text-[#4c0c0c] italic">
+                        <Heading className="text-4xl md:text-5xl font-bold mb-4 text-[#4c0c0c] italic">
                             Complement your home with one of our custom-built fences.
-                        </h2>
+                        </Heading>
                         <div className="flex items-center justify-center gap-4 mb-4">
                             <div className="h-[1px] w-16 bg-[#4c0c0c]/30"></div>
                             <div className="w-2 h-2 rounded-full bg-[#4c0c0c]"></div>

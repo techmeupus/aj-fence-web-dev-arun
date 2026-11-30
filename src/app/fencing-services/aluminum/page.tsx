@@ -2,8 +2,8 @@ import { Metadata } from 'next';
 import AluminumFencingContent from './AluminumFencingContent';
 
 export const metadata: Metadata = {
-    title: "Aluminum Fencing Services | Elegant & Durable Protection | AJ Fence",
-    description: "AJ Fence Inc. offers premium aluminum fencing solutions in Lakeland and Central Florida. Rust-resistant, low-maintenance, and elegant designs for your property.",
+    title: "Aluminum Fence Installers in Lakeland, FL | AJ Fence",
+    description: "Rust-proof aluminum & pool fences installed across Polk & Hillsborough. Pool-code compliant, lifetime finish. Free estimates from AJ Fence.",
     alternates: {
         canonical: "https://ajfencemfg.com/fencing-services/aluminum/",
     },

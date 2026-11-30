@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         '/about-us/',
         '/contact-us/',
         '/blog/',
+        '/fencing-services/',
         '/fencing-services/aluminum/',
         '/fencing-services/chain-link/',
         '/fencing-services/vinyl/',

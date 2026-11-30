@@ -9,8 +9,8 @@ import Contact from "@/components/home/Contact";
 import ContactForm from "@/components/home/ContactForm";
 
 export const metadata: Metadata = {
-  title: "AJ Fence – Trusted Fencing Company for Quality Fences",
-  description: "AJ Fence is a reliable fencing company providing professional fence installation and repair for homes and businesses with durable, long-lasting results.",
+  title: "AJ Fence | Fence Company Serving Polk & Hillsborough FL",
+  description: "Family-owned fence company since 2004. Wood, vinyl, aluminum & chain link installed across Lakeland, Tampa & Polk County. Call for a free estimate.",
   alternates: {
     canonical: "https://ajfencemfg.com/",
   },
@@ -167,8 +167,8 @@ const jsonLd = {
       "@type":"WebPage",
       "@id":"https://ajfencemfg.com/#webpage",
       "url":"https://ajfencemfg.com/",
-      "name":"AJ Fence – Trusted Fencing Company for Quality Fences",
-      "description":"AJ Fence is a reliable fencing company providing professional fence installation and repair for homes and businesses with durable, long-lasting results.",
+      "name":"AJ Fence | Fence Company Serving Polk & Hillsborough FL",
+      "description":"Family-owned fence company since 2004. Wood, vinyl, aluminum & chain link installed across Lakeland, Tampa & Polk County. Call for a free estimate.",
       "isPartOf":{
         "@id":"https://ajfencemfg.com/#website"
       },
@@ -244,31 +244,11 @@ const jsonLd = {
 };
 
 export default function Home() {
-  const heroSections = [
-    {
-      text: "AJ Fence – The Local Fencing Company Serving Polk & Hillsborough County, FL",
-      img: "/herosection/1.avif",
-      ctaText: "Contact Us Now",
-      ctaLink: "/contact-us/"
-    },
-    {
-      text: "AJ Fence – The Local Fencing Company Serving Polk & Hillsborough County, FL",
-      img: "/herosection/2.avif",
-      ctaText: "Contact Us Now",
-      ctaLink: "/contact-us/"
-    },
-    {
-      text: "AJ Fence – The Local Fencing Company Serving Polk & Hillsborough County, FL",
-      img: "/herosection/3.avif",
-      ctaText: "Contact Us Now",
-      ctaLink: "/contact-us/"
-    },
-    {
-      text: "AJ Fence – The Local Fencing Company Serving Polk & Hillsborough County, FL",
-      img: "/herosection/5.avif",
-      ctaText: "Contact Us Now",
-      ctaLink: "/contact-us/"
-    }
+  const heroImages = [
+    "/herosection/1.avif",
+    "/herosection/2.avif",
+    "/herosection/3.avif",
+    "/herosection/5.avif",
   ];
 
   return (
@@ -279,7 +259,10 @@ export default function Home() {
       />
       <main>
         <AnimatedSections
-          sections={heroSections}
+          title="AJ Fence – The Local Fencing Company Serving Polk & Hillsborough County, FL"
+          images={heroImages}
+          ctaText="Contact Us Now"
+          ctaLink="/contact-us/"
           showLogo={true}
           logoSrc="/aj_fence_logo.avif"
         />

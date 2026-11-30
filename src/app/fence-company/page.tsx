@@ -2,8 +2,8 @@ import { Metadata } from 'next';
 import FenceCompanyContent from './FenceCompanyContent';
 
 export const metadata: Metadata = {
-    title: "Fence Company in Lakeland, FL | Installation & Contractor Services - AJ Fence",
-    description: "Free, no-obligation fence consultation from AJ Fence - Lakeland's family-owned fence company since 2004. Licensed & insured, Polk & Hillsborough",
+    title: "Fence Company in Lakeland, FL | Free Estimates – AJ Fence",
+    description: "Lakeland's family-owned fence company since 2004. Licensed & insured. Wood, vinyl, aluminum & chain link. Get your free on-site estimate today.",
     alternates: {
         canonical: "https://ajfencemfg.com/fence-company/",
     },
