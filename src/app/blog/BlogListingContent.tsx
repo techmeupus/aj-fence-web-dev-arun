@@ -8,6 +8,15 @@ import ScrollReveal from '@/components/ui/ScrollReveal';
 
 const blogPosts = [
     {
+        title: "Fence Company in Lakeland, FL: How to Choose the Right One",
+        excerpt: "Choosing a fence company in Lakeland, FL? Compare fencing materials, installation costs, warranties, local regulations, and expert contractor selection tips.",
+        image: "/blog-post/fence.jpg",
+        date: "Dec 29, 2026",
+        author: "AJ Fence Team",
+        slug: "how-to-choose-fence-company-lakeland-fl",
+        category: "Hiring Guide"
+    },
+    {
         title: "How to Extend the Life of Your Aluminum Fence in Florida's Climate",
         excerpt: "Learn how to protect your aluminum fence from Florida's heat, humidity, salt air, and hurricanes with these expert maintenance tips from AJ Fence.",
         image: "/blog-post/aluminum fence maintenance tips.jpg",

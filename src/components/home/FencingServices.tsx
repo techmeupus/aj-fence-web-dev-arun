@@ -41,7 +41,7 @@ const FencingServices = () => {
                                     Transform your backyard with elegant privacy fences that enhance your property&apos;s beauty and security.
                                 </p>
                                 <Link
-                                    href="/residential-fencing"
+                                    href="/residential-fence"
                                     className="inline-flex items-center gap-2 border border-white/30 bg-white/10 backdrop-blur-sm text-white px-6 py-3 rounded-lg hover:bg-white hover:text-[#4c0c0c] transition-all duration-300"
                                 >
                                     Learn More <ArrowRight size={18} />

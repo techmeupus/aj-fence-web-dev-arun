@@ -101,12 +101,8 @@ export default function Navbar() {
                                             <div className="rounded-lg shadow-lg border border-[#e4c58a]/20 overflow-hidden" style={{ backgroundColor: "#4c0c0c" }}>
                                                 {[
                                                     { name: "Fence Company", href: "/fence-company/" },
-                                                    { name: "Fence Installation", href: "/fence-installation/" },
-                                                    { name: "Home Fencing", href: "/home-fencing/" },
-                                                    { name: "Vinyl Fence", href: "/vinyl-fence/" },
-                                                    { name: "Fence Contractor", href: "/fence-contractor/" },
-                                                    { name: "Chain Link Fence", href: "/chain-link-fence/" },
-                                                    { name: "Residential Fence", href: "/residential-fence/" }
+                                                    { name: "Vinyl Fence", href: "/fencing-services/vinyl/" },
+                                                    { name: "Chain Link Fence", href: "/fencing-services/chain-link/" }
                                                 ].map((link) => (
                                                     <Link
                                                         key={link.name}
@@ -279,12 +275,8 @@ export default function Navbar() {
                                                 ) : (
                                                     [
                                                         { name: "Fence Company", href: "/fence-company/" },
-                                                        { name: "Fence Installation", href: "/fence-installation/" },
-                                                        { name: "Home Fencing", href: "/home-fencing/" },
-                                                        { name: "Vinyl Fence", href: "/vinyl-fence/" },
-                                                        { name: "Fence Contractor", href: "/fence-contractor/" },
-                                                        { name: "Chain Link Fence", href: "/chain-link-fence/" },
-                                                        { name: "Residential Fence", href: "/residential-fence/" }
+                                                        { name: "Vinyl Fence", href: "/fencing-services/vinyl/" },
+                                                        { name: "Chain Link Fence", href: "/fencing-services/chain-link/" }
                                                     ].map((link) => (
                                                         <Link
                                                             key={link.name}

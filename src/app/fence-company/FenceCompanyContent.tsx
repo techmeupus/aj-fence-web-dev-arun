@@ -155,7 +155,7 @@ export default function FenceCompanyContent() {
                         <ScrollReveal delay={0.3} type="fade-up">
                             <div className="max-w-4xl">
                                 <h1 className="text-4xl md:text-7xl font-bold text-white mb-6 uppercase tracking-wider leading-tight">
-                                    Trusted Fence Company
+                                    Trusted Fence Company Polk & Hillsborough
                                 </h1>
                                 <p className="text-xl md:text-2xl text-[#e4c58a] font-poppins italic leading-relaxed mb-10 lg:mb-0">
                                     Elevating your home&apos;s appearance with quality craftsmanship and personalized design since 2004.
