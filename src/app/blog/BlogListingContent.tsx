@@ -8,6 +8,15 @@ import ScrollReveal from '@/components/ui/ScrollReveal';
 
 const blogPosts = [
     {
+        title: "Fence Repair Cost in Florida: What Affects the Price",
+        excerpt: "Discover fence repair costs in Florida, including vinyl, wood, aluminum and chain-link repairs, storm damage, labor costs and money-saving tips.",
+        image: "/blog-post/fencing installation.webp",
+        date: "Dec 29, 2026",
+        author: "AJ Fence Team",
+        slug: "fence-repair-cost-florida",
+        category: "Cost Guide"
+    },
+    {
         title: "Fence Company in Lakeland, FL: How to Choose the Right One",
         excerpt: "Choosing a fence company in Lakeland, FL? Compare fencing materials, installation costs, warranties, local regulations, and expert contractor selection tips.",
         image: "/blog-post/fence.jpg",
